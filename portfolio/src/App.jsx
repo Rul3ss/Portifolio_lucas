@@ -11,8 +11,13 @@ import ListaProjetos from "./components/ListaProjetos/ListaProjetos.jsx"
 import {perfil} from './data/perfil.js'
 import { coresDasTecnologias } from "./data/tecnologias.js"
 import { projetos } from "./data/projetos.js"
+import { useEffect } from "react"
 
 function App() {
+
+  useEffect(() => {
+    document.title = `${perfil.nome} - Portifólio`
+  }, [])
 
   return (
     <>
